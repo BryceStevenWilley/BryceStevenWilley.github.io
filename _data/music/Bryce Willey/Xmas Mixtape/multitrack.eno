@@ -6,10 +6,31 @@ released: 2026-12-01
 
 published: 2026-12-01T01:01:00-05:00
 
+cover: cover.jpg
+
 cover_description: Our christmas card for the year
 
+artists:
+- Bryce Willey
+- bryce.avx
+
 -- synopsis
-A mixtape I'm making for friends. Stay tuned for more!
+A Christmas mixtape for this year! All covers, and a mix of acoustic
+and electronic. It's been really fun to work on, hope you enjoy!
+
+Cover image is our Christmas card this year, by Kathleen Carroll
 -- synopsis
 
+--more
+1. O Tannenbaum, arranged by Vince Guaraldi (the Charlie Brown pianist). Just the intro and outro.
+2. Don't Shoot Me Santa, originally by the Killers. Guitar, vocals, piano, melodica by me, Bryce, tubular bells from Strudel, and drum samples from DrumGizmo / DRSKit2
+3. Feliz Navidad, made in Little Sound DJ (on the GameBoy)
+4. Rudolph The Techglow Reindeer, live coded by me, Bryce, in Strudel
+5. Jingle Bells. All instruments by me, Bryce
+6. White Winter Hymnal, originally by Fleet Foxes. All instruments by me, Bryce
+--more
+
 theme.cover_generator: blocks_dark
+theme.light:
+accent_hue = 30
+accent_chroma = 50
