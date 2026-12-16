@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Projects
-front-page: true
+front-page: false
 has_gallery: true
 permalink: /projects/
 headerImg:

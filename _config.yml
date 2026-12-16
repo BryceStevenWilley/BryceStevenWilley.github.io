@@ -31,8 +31,8 @@ baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://brycewilley.xyz" # the base hostname & protocol for your site, e.g. http://example.com
 github_username: BryceStevenWilley
 # twitter_username: wowitisbryce
-mastodon_instance: mastodon.publicinterest.town
-mastodon_username: brycew
+mastodon_instance: social.toplap.org
+mastodon_username: bryce_avx
 # gpg_keys: assets/gpg_key.gpg.txt
 show_rss: True
 

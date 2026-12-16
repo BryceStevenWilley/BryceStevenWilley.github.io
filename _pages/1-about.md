@@ -1,7 +1,7 @@
 ---
 layout: page
 title: About
-front-page: true
+front-page: false
 permalink: /about/
 headerImg:
   src: /assets/headers/jack-silly.jpg
